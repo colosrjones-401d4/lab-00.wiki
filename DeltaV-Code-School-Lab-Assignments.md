@@ -25,4 +25,4 @@ Languages: JavaScript, HTML, Node.js, Express.js CSS, SASS, SCSS, React, JQuery,
 | [Project: RESTy to React](class-30/README.md)        | [Project: RESTy to Hooks](class-35/README.md) | [Project: ToDone](class-40/README.md) | Final Exam |
 | Project Week                       |                             |                             |                             |
 
-[01: Assignment-Lab 00](https://github.com/colosrjones-401d4/lab-00)  
+[01: Assignment-Lab 00 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-00)  
