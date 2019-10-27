@@ -25,4 +25,32 @@ Languages: JavaScript, HTML, Node.js, Express.js CSS, SASS, SCSS, React, JQuery,
 | [Project: RESTy to React](class-30/README.md)        | [Project: RESTy to Hooks](class-35/README.md) | [Project: ToDone](class-40/README.md) | Final Exam |
 | Project Week                       |                             |                             |                             |
 
-[01: Assignment-Lab 00 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-00)  
+[01: Assignment-Lab 00 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-00)
+[02: Assignment-Lab 01 Node Ecosystem](https://github.com/colosrjones-401d4/lab-01) 
+[03: Assignment-Lab 02 Classes, Inheritance, Functional Programming](https://github.com/colosrjones-401d4/lab-02) 
+[04: Assignment-Lab 03 Async](https://github.com/colosrjones-401d4/lab-03) 
+[05: Assignment-Lab 04 Data Modeling With NoSQL Databases](https://github.com/colosrjones-401d4/lab-04) 
+[06: Assignment-Lab 05 HTTP and REST](https://github.com/colosrjones-401d4/lab-05) 
+[07: Assignment-Lab 06 Express](https://github.com/colosrjones-401d4/lab-06) 
+[08: Assignment-Lab 07 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-07) 
+[09: Assignment-Lab 08 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-08) 
+[10: Assignment-Lab 09 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-09) 
+
+[11: Assignment-Lab 10 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-10) 
+[12: Assignment-Lab 11 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-11) 
+[13: Assignment-Lab 12 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-12) 
+[14: Assignment-Lab 13 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-13) 
+[15: Assignment-Lab 14 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-14) 
+[16: Assignment-Lab 15 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-15) 
+[17: Assignment-Lab 16 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-16) 
+[18: Assignment-Lab 17 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-17) 
+[19: Assignment-Lab 18 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-18) 
+[20: Assignment-Lab 19 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-19) 
+[26: Assignment-Lab 20 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-20) 
+[27: Assignment-Lab 26 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-26)
+[28: Assignment-Lab 27 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-27) 
+[29: Assignment-Lab 28 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-28) 
+[30: Assignment-Lab 29 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-29) 
+[31: Assignment-Lab 30 Deployment Tutorial](https://github.com/colosrjones-401d4/lab-30) 
+
+
